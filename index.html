@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Registration Form</h2>
+      <form id="regForm">
+        <div class="field">
+          <label>First Name</label>
+          <input type="text" id="fname" />
+        </div>
+
+        <div class="field">
+          <label>Last Name</label>
+          <input type="text" id="lname" />
+        </div>
+
+        <div class="field">
+          <label>Surname / Family Name</label>
+          <input type="text" id="sname" />
+        </div>
+
+        <div class="field">
+          <label>Email</label>
+          <input type="text" id="email" />
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="password" />
+        </div>
+
+        <div class="field">
+          <label>Confirm Password</label>
+          <input type="password" id="confirmPassword" />
+        </div>
+
+        <div class="field">
+          <label>Gender</label>
+          <input type="radio" name="gender" value="Male" /> Male
+          <input type="radio" name="gender" value="Female" /> Female
+        </div>
+
+        <div class="field">
+          <label>Country</label>
+          <select id="country">
+            <option value="">Select Country</option>
+            <option value="Pakistan">Pakistan</option>
+            <option value="USA">USA</option>
+            <option value="UK">UK</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <input type="checkbox" id="terms" /> I agree to the Terms and
+          Conditions
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+      </form>
+
+      <div id="summary"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
